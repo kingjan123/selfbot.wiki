@@ -1,3 +1,0 @@
-# Installation
-* فارسی
-* English
